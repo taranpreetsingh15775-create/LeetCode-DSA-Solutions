@@ -37,14 +37,7 @@ public:
                     q.push(node->right);
                 }
             }
-            if(lv==0){
-                if(!(level[0]%2!=0)){
-                    return false;
-                }else{
-                    lv++;
-                     continue;
-                }
-           }
+            
             if(lv%2==0){
                 if(!(level[0]%2!=0)){
                     return false;
