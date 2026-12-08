@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1609-even-odd-tree) |
 | [2236-root-equals-sum-of-children](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2236-root-equals-sum-of-children) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1302-deepest-leaves-sum](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1302-deepest-leaves-sum) |
 | [1315-sum-of-nodes-with-even-valued-grandparent](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1315-sum-of-nodes-with-even-valued-grandparent) |
 | [1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1379-find-a-corresponding-node-of-a-binary-tree-in-a-clone-of-that-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1609-even-odd-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/1971-find-if-path-exists-in-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/taranpreetsingh15775-create/LeetCode-DSA-Solutions/tree/master/2658-maximum-number-of-fish-in-a-grid) |
