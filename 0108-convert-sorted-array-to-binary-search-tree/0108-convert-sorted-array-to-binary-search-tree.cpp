@@ -12,42 +12,20 @@
 class Solution {
 public:
     TreeNode* sortedArrayToBST(vector<int>& nums) {
-        int l=0;
-        int r=nums.size()-1;
-        int mid=l+r/2;
-        TreeNode* root=NULL;
-        traverseByMid(nums,l,r,root);
-        return root;
+        return buildBST(nums, 0, nums.size() - 1);
     }
-    TreeNode* insertIntoBST(TreeNode* root, int val) {
-        if (root == NULL) {
-            return new TreeNode(val);
+
+    TreeNode* buildBST(const vector<int>& nums, int left, int right) {
+        if (left > right) {
+            return nullptr;
         }
-        
-        if (val < root->val) {
-            root->left = insertIntoBST(root->left, val);
-        } else {
-            root->right = insertIntoBST(root->right, val);
-        }
-        
-        return root;
-    }
 
-    void traverseByMid(const vector<int>& nums, int left, int right,TreeNode* &root) {
+        int mid = left + (right - left) / 2;
+        TreeNode* node = new TreeNode(nums[mid]);
 
-    if (left > right) {
-        return;
-    }
+        node->left = buildBST(nums, left, mid - 1);
+        node->right = buildBST(nums, mid + 1, right);
 
-    int mid = left + (right - left) / 2;
-    if(root!=NULL){
-        insertIntoBST(root,nums[mid]);
+        return node;
     }
-    if(root==NULL){
-        root=insertIntoBST(root,nums[mid]);
-    }
-    traverseByMid(nums, left, mid - 1,root);
-    traverseByMid(nums, mid + 1, right,root);
-}
-
 };
