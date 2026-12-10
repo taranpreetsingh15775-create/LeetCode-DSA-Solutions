@@ -17,6 +17,12 @@ public:
         }
         bool ptr=false;
 
+                if(depth==1){
+                    TreeNode* nnode=new TreeNode(val);
+                    nnode->left=root;
+
+                    return nnode;
+                }
         queue<TreeNode*> q;
         q.push(root);
         int dep=1;
@@ -29,12 +35,6 @@ public:
 
                 TreeNode* node = q.front();
                 q.pop();
-                if(depth==1){
-                    TreeNode* nnode=new TreeNode(val);
-                    nnode->left=node;
-
-                    return nnode;
-                }
                 if (dep==depth-1){
                     TreeNode* nnode1=node->left;
                     TreeNode* nnode2=node->right;
@@ -47,15 +47,15 @@ public:
                     if(ptr==false){
                         ptr=true;
                     }
-                }
+                }else{
 
-                if(node->left!=NULL){
-                    q.push(node->left);
+                    if(node->left!=NULL){
+                        q.push(node->left);
+                    }
+                    if(node->right!=NULL){
+                        q.push(node->right);
+                    }
                 }
-                if(node->right!=NULL){
-                    q.push(node->right);
-                }
-
             }
             if(ptr)
             return root;
