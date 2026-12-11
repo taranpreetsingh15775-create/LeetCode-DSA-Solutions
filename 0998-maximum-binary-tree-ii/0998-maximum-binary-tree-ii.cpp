@@ -21,10 +21,6 @@ public:
             TreeNode* newn=new TreeNode(val);
             newn->left=root;
             return newn;
-        }
-        
-        if(val>root->val){
-            root->left=insertIntoMaxTree(root->left,val);
         }else{
             root->right=insertIntoMaxTree(root->right,val);
         }
